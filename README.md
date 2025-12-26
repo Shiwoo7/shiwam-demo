@@ -1,3 +1,3 @@
 # shiwam-demo
 this is my first git repository
-auhtor-shiwam
+auhtor-shiwam kumar
